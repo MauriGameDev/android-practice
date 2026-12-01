@@ -1,0 +1,13 @@
+<resources>
+
+    <string name="app_name">WordRoomApp</string>
+
+    <string name="hint_word">Word...</string>
+
+    <string name="button_save">Save</string>
+
+    <string name="empty_not_saved">Enter a word before saving.</string>
+
+    <string name="add_word">Add word</string>
+
+</resources>
